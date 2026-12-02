@@ -15,7 +15,7 @@ Codex에 요청해 자기소개 웹 페이지를 만들고, 공개된 매장 정
 | 과제형 실습 | `todo/app.py` (만들 파일) | 문서 "3일차 과제형 실습"을 따라 Codex로 만드는 할 일 앱입니다 |
 | 과제형 실습 | `collect/aitimes.py`, `collect/requirements-aitimes.md` (만들 파일) | 과제 2의 AI타임스 뉴스 목록 수집 스크립트와 요구사항입니다 |
 | 실습 자료 | `docs/flexible-work-manual-2024.pdf`, `docs/student-scores.csv` | PDF 문서 분석 실습에 쓰는 정부 문서(고용노동부 「일·생활 균형을 위한 유연근무 활용 매뉴얼」, 2024.10.)와 구글 시트 실습에 쓰는 가상 학생 20명의 점수입니다 |
-| 시간이 남으면 | `resume/sample-inputs.md` | 과제 3의 자소서 첨삭 에이전트를 시험할 때 넣는 예시 입력입니다. `resume/requirements.md` 파일과 에이전트(`resume/app.py`)는 직접 만듭니다 |
+| 시간이 남으면 | `resume/samples/` | 과제 3의 자소서 첨삭 앱을 시험할 때 쓰는 예시 자소서, 채용 공고, 회사 정보 파일입니다. 앱은 `resume` 폴더에 직접 만듭니다 |
 
 ## 제출할 내용
 
