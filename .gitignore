@@ -16,3 +16,6 @@ __pycache__/
 
 # Playwright MCP 가 저장소 맨 위에 만드는 폴더
 .playwright-mcp/
+
+# Superpowers 플러그인이 화면 목업을 띄울 때 만드는 폴더
+.superpowers/
