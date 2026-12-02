@@ -1,6 +1,7 @@
 todo/
 resume/
 error-practice/
+interview/
 pyproject.toml
 uv.lock
 .python-version
